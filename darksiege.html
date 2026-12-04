@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dark Siege Primer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&family=Courier+Prime:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#121112);--ink:light-dark(#141414,#efece6);--pink:#ff2d7a;--rule:light-dark(#d9d5cc,#3a3638);--panel:light-dark(#f1eee7,#1d1b1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+.top{background:#141414;color:#fff;padding:clamp(28px,5vw,56px) max(5vw,16px);border-bottom:8px solid var(--pink)}
+.top a{color:#fff;font-weight:600}
+.top h1{font:clamp(40px,7vw,72px)/1 'Archivo Black',Impact,sans-serif;margin:8px 0 6px;letter-spacing:-.01em}
+.top p{margin:0;max-width:62ch;color:#e6e3dc}
+main{max-width:920px;margin:0 auto;padding:16px max(5vw,16px) 64px}
+h2{font:32px/1.1 'Archivo Black',Impact,sans-serif;margin:48px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+h3{font-size:20px;margin:28px 0 8px}
+blockquote,p em:only-child{font-family:'Courier Prime',monospace}
+.scroll{overflow-x:auto;margin:12px 0 20px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{background:var(--ink);color:var(--bg);text-align:left;padding:8px 10px;vertical-align:top}
+td{border-bottom:1px solid var(--rule);padding:8px 10px;vertical-align:top}
+tr:nth-child(even) td{background:var(--panel)}
+ul{padding-left:1.2em}li p{margin:4px 0}
+a{color:inherit}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 5px}}
+</style></head><body>
+<header class="top"><a href="index.html">&larr; David Matalon</a><h1>Dark Siege</h1><p>Sci-fantasy roleplay in a brave, doomed world. By David Matalon.</p></header>
+<main>
+<p><em>On Bellenos, a war for the fate of the universe is about to begin…</em></p>
+<p>It is a world of crystal-powered airships and living machines, of seven human nations and seven enchanted races, where any hero can channel supernatural powers from the Fireheart. But an unseen darkness is awakening while the nations are too busy squabbling over land, wealth and precious Aethyium crystal to notice.</p>
+<h2 id="the-dark-prophecy">The Dark Prophecy</h2>
+<p>Seven hundred years of peace have lulled the people of Bellenos into a false sense of security. Legends of the old doom are wives’ tales used to frighten children. Even the most ancient scholars barely recall the stories of those dark days, and even fewer understand the significance of the evil omens now emerging in their world, and the dreadful fate they portend.</p>
+<p>The famed Oracle of Ralbuot’s Tower in the city-state of Rooin appears before the Aegis League, warning she has had a dark vision of the future: the Prophecy of the Dark Siege, which will end with their world in flames, its people enslaved, and souls consumed by evil.</p>
+<p>The gathered leaders of the Elder States dismiss her as a madwoman, and in reaction the House Arcania outlaws Freelore across the world, decreeing that anyone attuning to the Fireheart who is not an authorized guild Dain shall be put to death.</p>
+<p>As tales of monsters multiply, terrified whispers soon speak fell names Bellenos has not heard since before there were songs. And dark Nexii begin to appear: holes of dark energy that spawn monsters, twist wildlife into terrible creatures, and corrupt the hapless souls who wander into them.</p>
+<p>Only you, a brave soul some call Hero, can dare to defy the laws, channel the powers of the Incarnates and stop this dark power from rising! Only your skills, wits and Nerve hold the chance of saving existence from oblivion. Only you can defeat the <strong>DARK SIEGE!</strong></p>
+<h2 id="fifteen-nations">Fifteen Nations</h2>
+<p>Heroes come from seven human nations, seven enchanted races and the outlaw badlands of the Sjaard.</p>
+<h3 id="the-elder-states">The Elder States</h3>
+<p>The humans of Bellenos call themselves the Brundsmun, and are descended from seven ancient clans. Sadly, many of the old ties of kinship have been forgotten.</p>
+<ul>
+<li><p><strong>Mun-Palass.</strong> The largest state, ruled by an Alvereign who has worn no crown for centuries, sworn to atone for an ancestor’s broken oath.</p></li>
+<li><p><strong>Casteel.</strong> The youngest state, born of revolution. Its fighters are deadly with a blastrod, and the Aegis League meets in its capital.</p></li>
+<li><p><strong>Reboal.</strong> Scrappy mountain riders who live for speed: quick to laugh, quick to anger and quick to forgive. Their best pilots fly Sky-Cutters.</p></li>
+<li><p><strong>Rooin.</strong> Battle-hardened Glorisons, wardens of the eastern shore who use Aethyium crystals to power walking suits of battle armor.</p></li>
+<li><p><strong>Phaedrii.</strong> Cunning inventors and the scintillating spires of Sera-Tin-Opal, ruled by the wizards of the House Arcania.</p></li>
+<li><p><strong>Iverin.</strong> The great merchant ports on the Sea of Omens, where the mind-mages of the Guild of Shrouds are feared.</p></li>
+<li><p><strong>Hogh.</strong> Giant men, honest and strong, who grow bored in peacetime and turn to arena games and the occasional raid.</p></li>
+<li><p><strong>The Sjaard.</strong> Not a state at all: lawless badlands run by crime lords, home to the City of the Dozen Dark Delights.</p></li>
+</ul>
+<h3 id="the-vayld-races">The Vayld races</h3>
+<p>The non-humans are called the Vayld races, “the Enchanted” in the Elder-tongue, and every one of them has a natural affinity for magic.</p>
+<ul>
+<li><p><strong>Bosvoortii.</strong> Short, snouted and tusked (tusks they adorn with jewels), with a second thumb on each hand. The greatest Artificers in Bellenos, they built the Ae-Ship, the Sky-Cutter and the Thrall (fantasy bots), and want to do everything first, do it best, and do it so no one will ever do it better.</p></li>
+<li><p><strong>Dachys.</strong> Seven-foot, four-hundred-pound rock men who live up to a thousand years and are sworn never to take a life. Fewer than a thousand of them exist.</p></li>
+<li><p><strong>Edamese.</strong> Hairless, hollow-boned desert philosophers with thin “wings” on their backs that gather moisture from the air. They once conquered the north for its own good, and still try to “help.”</p></li>
+<li><p><strong>Imryans.</strong> Every one is born with a magical power. Their skin sparkles with a metallic sheen; they love duels but not death, danger but not pain, seduction but not commitment.</p></li>
+<li><p><strong>Padduck.</strong> Half the height of a man, furred, and able to glide. Fearless explorers, except in the face of “evil,” which their superstitions find in the most ridiculous places.</p></li>
+<li><p><strong>Shadelings.</strong> Illusionists of the ice forests, ruled by a council whose members are never named. Not evil, only mysterious, and part of a grand scheme. Whatever that scheme may be!</p></li>
+<li><p><strong>Thanandrians.</strong> Clawed, striped hunter tribes of the jungle, unmatched in battle, who live by ancient ritual. A Thanandrian courtship takes four days of dancing.</p></li>
+</ul>
+<h2 id="crystal-powered-wonders">Crystal-Powered Wonders</h2>
+<p>Everything that flies, rolls or thinks in Bellenos runs on Aethyium, a crystal that stores the energy of the Fireheart. It is precious, and the machines are difficult to build, so they are far from plentiful.</p>
+<ul>
+<li><p><strong>Ae-Ships.</strong> Flying craft built as “bare frames.” The crystal generates a translucent shield that forms the hull, and the fastest are rumored to break 200 miles an hour.</p></li>
+<li><p><strong>Sky-Cutters.</strong> One-man Ae-Ships flown with two runed rods that sense the pilot’s will. Reboal’s best compete in the yearly Aer-Joust.</p></li>
+<li><p><strong>Aethyr Zoomers.</strong> Narrow one-man hover-rigs that skim three to six feet above the ground. Zoomsmen ride them to carry the news.</p></li>
+<li><p><strong>Chuggers and Land Gliders.</strong> Self-propelled wagons for merchants, and four-passenger hover-coaches.</p></li>
+<li><p><strong>Thralls.</strong> Living machines that read the wishes of whoever touches their command rune. They open doors, light rooms, fly ships and answer questions.</p></li>
+<li><p><strong>Servitors.</strong> The most advanced machines in Bellenos: walking, rolling or hovering Thralls that fetch, lift, guard and serve. Some can even attack.</p></li>
+<li><p><strong>Blastrods and Tarn-blasters.</strong> Crystal-fired rifles. The blastrod won Edam an empire; the Tarn-blaster is the Legion’s newest.</p></li>
+</ul>
+<h2 id="heroes">Heroes</h2>
+<p>Every hero rolls for the event that shaped their youth (Battle Bred, Death Wish, Rig Racer, Mark of Legend), and that event points toward one of more than thirty vocations. A few of them, in their own words:</p>
+<p><strong>Zoomsman.</strong> “My rig is near wrecked, my hair thick with the beetles of the Tanglelands, my face buried beneath the dust of the wylderness roads. The states are in a panic, I tell you, and no one is saying why.” Daredevil couriers who tear across hostile country to carry news no one else can.</p>
+<p><strong>Aegis Legionnaire.</strong> “When I saw Grand Vizier Pa-Shad, our old overseer, hand the Amulets of Casteel over to General Adamis Levelin, I thought for sure the war was over. Three tours later, I can tell you my friend, it’s only just begun.”</p>
+<p><strong>Arenian.</strong> “The sound of the crowd, the taste of fear, the sight of blood… it all smells like money to me.” Gladiators of Skoll, Joost and the deadly Races.</p>
+<p><strong>Blademaster.</strong> Initiates of the Yung-Zee Citadel, founded by a Ka-Nondan master exiled for preaching peace. They fight with the sword alone and hire it out only for noble causes.</p>
+<p><strong>Young Hero.</strong> Farmers of the Frange who trade their plowshares for swords when the beasts come down from the mountains.</p>
+<p><strong>Journey-Mage.</strong> “We have been forewarned by prophecy, guided by the stars and taught by history that there would be a time when all our knowledge would be put to the test. Well, that time has come… Fireheart, feed me with your radiance and grant me the power to avail against our enemies!”</p>
+<p><strong>Disguised Valiant.</strong> Brundsmun sworn to defend against the Drallkindon, who travel in disguise to redeem the shame of their forefathers.</p>
+<p>…plus Glorisons, Outland Custos, Wylderness Wildmen, Aerial Scouts, Beast Wranglers, Thieves, Fibbsmen, Mechanists, Wyrdelockes, Okantu Disciples and more.</p>
+<h2 id="attunement">Attunement</h2>
+<p>Magic in Bellenos isn’t locked up in a wizard’s tower. Any hero can attune to one of the Incarnates, the gods of Bellenos, and draw Transcendent Powers from the Fireheart.</p>
+<p>It’s less like classic Tolkien wizards and more of an anime vibe: a Glorison who channels Maestrum’s fire can set his blade aflame mid-swing. But the Fireheart has a dark side, and power taken carelessly leaves Dark Points on the soul. Collect ten, and a hero may be lost to evil for good.</p>
+<div class="scroll"><table>
+
+<thead>
+<tr class="header">
+<th><strong>Incarnate</strong></th>
+<th><strong>Domain</strong></th>
+<th><strong>A hero attuned to it might…</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Aylan</td>
+<td>Light, life and peace</td>
+<td>Mend the wounded, or blind a foe with radiance</td>
+</tr>
+<tr class="even">
+<td>Maestrum</td>
+<td>War and fire</td>
+<td>Wreathe a blade in flame, or steady a wavering line with a war cry</td>
+</tr>
+<tr class="odd">
+<td>Oseidun</td>
+<td>Water, storms and prophecy</td>
+<td>Fill a Sky-Cutter’s sails with wind, or glimpse the next moment of a fight</td>
+</tr>
+<tr class="even">
+<td>Lodyi</td>
+<td>Illusion and trickery</td>
+<td>Walk unseen through a crowded hall, or wear a stranger’s face</td>
+</tr>
+<tr class="odd">
+<td>Grummund</td>
+<td>Earth, wealth and knowledge</td>
+<td>Read the history of a stone, or turn a blow on skin like rock</td>
+</tr>
+<tr class="even">
+<td>Kaws’K</td>
+<td>Beasts and passion</td>
+<td>Track by scent, speak with a mount, or fight with a beast’s fury</td>
+</tr>
+<tr class="odd">
+<td>Yon-Koldin</td>
+<td>Death</td>
+<td>Hear the last words of the dead, or drain the life from a wound</td>
+</tr>
+</tbody>
+</table></div>
+
+</main></body></html>
